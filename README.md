@@ -63,11 +63,6 @@ My work is driven by one idea: **Africa deserves software built for it, by it.**
 
 ## 💡 Projects
 
-### [youtube-shorts-gen](https://github.com/MrViincciLeRoy/youtube-shorts-gen)
-> No description provided.
-
-![Lang](https://img.shields.io/badge/Python-informational?style=flat)
-
 
 
 ## 📊 GitHub Stats
